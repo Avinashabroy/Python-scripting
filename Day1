@@ -4,4 +4,6 @@
 name = input("Please enter your name: ")
 
 # Print the personalized greeting using an f-string
-print(f"Hello, {name}! Welcome to Python scripting.")
+print(f"Hello, {name}! Welcome to Python scripting.")    
+#f"...": This indicates an f-string (formatted string literal). 
+#It's a modern way in Python to embed expressions and variables directly inside a string. The f before the opening quotation mark is what makes it an f-string.
